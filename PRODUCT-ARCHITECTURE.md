@@ -1,4 +1,5 @@
- FUNCTION CLUSTERING
+FUNCTION CLUSTERING
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/b9f71450-b330-4f2a-b8ec-2a8fa0c4cfef" />
 
 
 

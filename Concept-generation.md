@@ -43,6 +43,12 @@ CONCEPT DESIGN  
 |6| Obstacle handling | Front wedge | Lifting forks | Reinforced bumper | Adjustable front ramp|
 |7| Safety system | Emergency stop switch | Motor cutoff switch | Protective guard | Battery isolation switch|
 
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/e3e237c3-e758-46a4-986d-995dd8170559" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/29b514dc-18eb-4126-96cb-f53a2151a9b0" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/d23ea440-19df-42ca-81ec-dd0dfe38da3d" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/ed17baa3-6a37-4e1d-83c4-37d535cce2f7" />
+
+
 
 
   

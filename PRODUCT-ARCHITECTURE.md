@@ -1,5 +1,5 @@
  FUNCTION CLUSTERING
-[text](url)
+
 
 
 
@@ -64,6 +64,15 @@ INTERACTION BETWEEN SUBSYSTEM
 | Spatial | Wired Connection | Shared Chassis|
 | Data | Activation Signals | Motion Coordination|
 | Material | Electrical Energy | Impact Force|
+
+
+
+|Interaction Details|
+|-------------------|
+|Attack activation|
+|impact resistance|
+|opponent pushing|
+
 
 
 

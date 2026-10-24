@@ -49,6 +49,9 @@ CONCEPT DESIGN  
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/ed17baa3-6a37-4e1d-83c4-37d535cce2f7" />
 
 
+Activity 2 - Function Tree
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/6590ab25-1510-4386-a29f-5d7a0dd034cf" />
 
 
   

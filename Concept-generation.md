@@ -22,14 +22,8 @@
 
 Activity - 3 : Morphological Chart
 
-|Serial NO|Subfunctions|Means 1|Means 2|Means 3|Means 4|
-|---------|------------|-------|-------|-------|-------|
-|1| Moving the bot | DC geared motors | Servo motors | Stepper motors | Brushless DC motors |
-|2| Controlling the bot | Wired controller | Bluetooth control | Wi-Fi control | RF remote control |  
-|3| Attacking the opponent | Front pushing blade | Rotating disc | Lifting arm | Wedge mechanism |  
-|4| Protecting the bot | Metal armour | Plastic cover | Aluminium frame | Steel plate |  
-|5| Supplying power | Rechargeable battery | Li-ion battery pack | LiPo battery pack | DC power supply |  
-|6| Detecting the opponent | Ultrasonic sensor | Infrared sensor | Camera module | Distance sensor |
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a36a4e51-e700-4efe-b15f-df80ee003379" />
+
 
 CONCEPT DESIGN  
     
@@ -43,12 +37,13 @@ CONCEPT DESIGN  
 |6| Obstacle handling | Front wedge | Lifting forks | Reinforced bumper | Adjustable front ramp|
 |7| Safety system | Emergency stop switch | Motor cutoff switch | Protective guard | Battery isolation switch|
 
-
-
-
 Activity 2 - Function Tree
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9f09132e-b42e-4af5-84a1-4adff57671e6" />
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/7c2edbd9-908d-43ba-87b5-06a410a664de" />
+
+
+
+
 
 
 

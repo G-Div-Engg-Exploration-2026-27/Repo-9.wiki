@@ -42,6 +42,11 @@ Activity 2 - Function Tree
 <img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/7c2edbd9-908d-43ba-87b5-06a410a664de" />
 
 
+<img width="1596" height="1200" alt="image" src="https://github.com/user-attachments/assets/c76ad604-99ff-4e05-8faf-ece0387d7c99" />
+
+
+
+
 
 
 

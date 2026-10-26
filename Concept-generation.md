@@ -1,25 +1,26 @@
-|Team-9|Functions from User Perspective|Functions from Designer perspective|
-|------|-------------------------------|-----------------------------------|
-|1|controlling the battle bot|desiging the control system|
-|2|Moving the bot forward and backward|Installing drive motors|
-|3|Turning the bot left and right |Designing the steering mechanism|
-|4|Attacking the opponent|Designing the attack mechanism|
-|5|Pushing the opponent|Providing a strong pushing structure|
-|6|Defending against attacks|Designing protective armour|
-|7|Detecting the opponent|Installing sensors or a camera|
-|8|Maintaining balance and stability |Designing a stable chassis|
-|9|Avoiding obstacles|Programming obstacle detection|
-|10| Stopping the bot when required | Installing a motor control and stop system|
-|11| Supplying power to the bot | Integrating a battery and power circuit|
-|12| Operating the bot remotely | Integrating a wireless remote-control system|
-|13| Moving quickly in the arena | Selecting suitable motors and wheels|
-|14| Withstanding collisions | Using strong and durable materials|
-|15| Repairing the bot after a match | Designing easily accessible components|
-|16| Changing the battery easily | Designing an easy battery replacement system|
-|17| Operating the bot safely | Adding safety switches and protective covers|
-|18| Protecting internal components | Providing a protective enclosure|
-|19| Checking the battery level | Integrating a battery level indicator|
 
+|TEAM5 | Functions from User Perspective | Functions from Designer perspective|
+|----- |-------------------------------- | -----------------------------------|
+1 | Indicating that the bot is powered on | Installing a status indicator LED
+2 | Climbing over small obstacles | Designing an elevated chassis with suitable ground clearance
+3 | Preventing the battery from shifting | Designing a secure battery holder
+4 | Attacking the opponent | Designing the attack mechanism
+5 | Detecting the opponent | Integrating proximity sensors
+6 | Protecting the battery during impacts | Designing a reinforced battery compartment
+7 | Maintaining traction on the arena floor | Selecting high-grip tyres
+8 | Reducing damage during impacts | incorporating shock-absorbing elements.
+9 | Avoiding obstacles | Programming obstacle detection
+10 | Stopping the bot when required | Integrating a motor braking system
+11 | Protecting the bot's corners during impacts | Installing reinforced corner bumpers
+12 | Operating the bot remotely | Integrating a wireless remote-control system
+13 | Preventing the bot from overheating | Providing adequate motor cooling
+14 | Adjusting the bot's speed | Implementing variable-speed motor control
+15 | Protecting wires from damage | Routing wires through protective conduits
+16 | Improving the durability of moving joints | Using wear-resistant joint materials
+17 | Protecting sensors from collision damage | Installing recessed sensor mounts
+18 | Maintaining wireless connectivity | Optimising the antenna placement
+19 | Checking the battery level | Integrating a battery level indicator
+  
 Activity - 3 : Morphological Chart
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a36a4e51-e700-4efe-b15f-df80ee003379" />

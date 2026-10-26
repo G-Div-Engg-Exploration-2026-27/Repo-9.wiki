@@ -1,5 +1,11 @@
 1.Basic Components Of A Battle Bot
- | SI.NO | Components | Description | Picture | Example |
- |------|--------------|-----------|------------|---------|
- | content| content 2 | 
- 
+ | SI.NO | Components | Description | Picture |
+ |------|--------------|-----------|------------|
+ | 1 | Chassis/Frame | The main body of the robot that supports and holds all the components together. |
+ | 2 | DC Geared Motors | Convert electrical energy into mechanical rotation to move the robot.The gear box increases torque and helps the robot push objects |
+ | 3 | Wheels or Tracks | Enable the robot to move forward,backward and turn.Wheels are simpler,while tracks provide better traction on some surfaces. |
+ | 4 | Motor driver/ESC | Controls the speed and direction of the motors according to commands from the controller or receiver. |
+ | 5 | Battery Pack | Supplies electrical power to the motors and electronic circuits. |
+ | 6 | Controller Board | Process programmed instructions and controls the robot's movements and sensors.An Arduino is one example. |
+ | 7 | Remote control and Receiver | Allows the operator to wirelessly control the robot's movement and any additional mechanisms. |
+ | 8 | Power switch/kill switch | Turns the robot on and off.A kill switch provides 

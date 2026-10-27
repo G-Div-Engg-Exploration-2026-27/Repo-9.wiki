@@ -1,6 +1,6 @@
-1.Basic Components Of A Battle Bot
- | SI.NO | Components | Description | Picture |
- |------|--------------|-----------|------------|
+![alt](url)1.Basic Components Of A Battle Bot
+ | SI.NO | Components | Description | 
+ |------|--------------|-----------|
  | 1 | Chassis/Frame | The main body of the robot that supports and holds all the components together. |
  | 2 | DC Geared Motors | Convert electrical energy into mechanical rotation to move the robot.The gear box increases torque and helps the robot push objects |
  | 3 | Wheels or Tracks | Enable the robot to move forward,backward and turn.Wheels are simpler,while tracks provide better traction on some surfaces. |

@@ -48,6 +48,8 @@ Activity 2 - Function Tree
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3c9a09e1-8d29-4a2b-a23b-62143d71a430" />
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/4e3d1f1a-0575-4ac8-8fcd-32eb97cff0f1" />
 <img width="1600" height="1112" alt="WhatsApp Image 2026-10-27 at 03 23 56" src="https://github.com/user-attachments/assets/f5e666fe-eb8c-47fe-ad93-42f366906c55" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8693cf55-be64-4480-a6a8-98abd357b1b7" />
+
 
 
 

@@ -57,15 +57,14 @@ ESTABILISHING THE FUNCTIONS:
 |SL NO.|FUNCTIONS|
 |------|---------|
 |1.|Records the movements through camera|
-|2.|Controlled both manually or using a remote|
-|3.|Inbuilt speakers for sound effects|
-|4.|Senses the enemies through sensors|
-|5.|Convertable and rotatable| 
-|6.|Visual effects given by RGB lights|
+|2.|Controlled using a remote|
+|3.|Senses the enemies through sensors|
+|4.|Convertable and rotatable| 
+|5.|Visual effects given by RGB lights|
 
 PROBLEM DEFINITION VERSION 1.3
 
-Design a battle bot that is portable , remote controlled , has high bettery durability and follows safety rules which should be compact within the dimension of 30*20*20 cm , weight of 3kgs , 4-wheel configuration , material of mild steel for body , material of lightweight aluminium for protection under a budget of Rs.5000 within the timelimit of 3 months which even records the movements through camera , senses enemies through sensors , gives visual effects by RGB lights , has inbuilt speakers for sound effects and which is convertable and rotatable controlled manually or using a remote that performs effectively in the arena.
+Design a battle bot that is portable , remote controlled , has high bettery durability and follows safety rules which should be compact within the dimension of 30*20*20 cm , weight of 3kgs , 4-wheel configuration , material of mild steel for body , material of lightweight aluminium for protection under a budget of Rs.5000 within the timelimit of 3 months which even records the movements through camera , senses enemies through sensors , gives visual effects by RGB lights and which is convertable and rotatable controlled using a remote that performs effectively in the arena.
 
 
 

@@ -29,15 +29,15 @@ Activity - 3 : Morphological Chart
 
 CONCEPT DESIGN  
     
-|Serial No|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
-|---------|------------|---------|---------|---------|---------|
-|1| Movement system | Four-wheel | Two-wheel drive | Tracked wheels | Omni wheels|
-|2| Attack mechanism | Rotating disc | Lifting arm | Wedge-shaped blade | Spinning drum|
-|3| Power supply | Rechargeable battery | Li-ion battery | LiPo battery | High-capacity battery|
-|4| Control system | Remote control | Bluetooth control | Wi-Fi control | Radio-frequency control|
-|5| Chassis design | Mild steel frame | Aluminium frame | Stainless steel frame | Reinforced metal frame|
-|6| Obstacle handling | Front wedge | Lifting forks | Reinforced bumper | Adjustable front ramp|
-|7| Safety system | Emergency stop switch | Motor cutoff switch | Protective guard | Battery isolation switch|
+|Serial No|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|concept 5|
+|---------|------------|---------|---------|---------|---------|---------|
+|1| Movement system | Four-wheel | Two-wheel drive | Tracked wheels | Omni wheels|Tracked wheel system|
+|2| Attack mechanism | Rotating disc | Lifting arm | Wedge-shaped blade | Spinning drum|Fixed front wedge|
+|3| Power supply | Rechargeable battery | Li-ion battery | LiPo battery | High-capacity battery|12V rechargeable battery|
+|4| Control system | Remote control | Bluetooth control | Wi-Fi control | Radio-frequency control|Wired remote control|
+|5| Chassis design | Mild steel frame | Aluminium frame | Stainless steel frame | Reinforced metal frame|HDPE plastic frame|
+|6| Obstacle handling | Front wedge | Lifting forks | Reinforced bumper | Adjustable front ramp|Flexible front flap|
+|7| Safety system | Emergency stop switch | Motor cutoff switch | Protective guard | Battery isolation switch|Fuse-protected circuit|
 
 Activity 2 - Function Tree
 

@@ -50,7 +50,7 @@ IDENTIFYING CONSTRAINTS:
 
 PROBLEM DEFINITION VERSION 1.2
 
-Design a battle bot that is portable , remote controlled , has high battery durability and follows safety rules which should be compact within the dimension of 30*20*20 cm , weight of 3kgs , 4-wheel configuration , material of mild steel for body , material of lightweight aluminium for protection under a budget of Rs.5000 within the timelimit of 3 months that performs effectively in the arena.
+Design a battle bot that is portable , remote controlled , has high battery durability and follows safety rules which should be compact within the dimension of 30*20*20 cm , weight of 3kgs , 4-wheel configuration , material of acrylic for body ,also material of acrylic protection under a budget of Rs.5000 within the timelimit of 3 months that performs effectively in the arena.
 
 ESTABILISHING THE FUNCTIONS:
 
